@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NutriPlan - Shopping List</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="nav-container">
+            <div class="nav-brand">
+                <button class="mobile-menu-btn" id="mobile-menu-btn">
+                    <i class="fas fa-bars"></i>
+                </button>
+                <a href="home.html" class="logo">NutriPlan</a>
+            </div>
+            <nav>
+                <ul class="nav-links" id="nav-links">
+                    <li><a href="home.html">Home</a></li>
+                    <li><a href="recipes.html">Recipes</a></li>
+                    <li><a href="meal-planner.html">Meal Planner</a></li>
+                    <li><a href="shopping-list.html" class="active">Shopping List</a></li>
+                </ul>
+            </nav>
+
+            <div class="user-profile">
+                <span class="user-name">Healthy Eater</span>
+                <img src="https://i.pravatar.cc/100?img=1" alt="Profile" class="avatar">
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <div style="margin: 0; padding: 4rem max(5%, calc((100% - 1200px) / 2)) 0;">
+            <div class="shopping-header">
+                <div>
+                    <h1>Shopping List</h1>
+                    <p>Your ingredients are organized by category to make shopping effortless.</p>
+                </div>
+                <div class="action-buttons">
+                    <button class="btn btn-white"><i class="fas fa-share-alt"></i> Share</button>
+                    <button class="btn btn-white"><i class="fas fa-print"></i> Print</button>
+                    <button class="btn btn-primary" style="background-color: var(--primary-green); color: white;"><i class="fas fa-file-pdf"></i> Export PDF</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="shopping-layout">
+            <div class="categories-area">
+                <div class="categories-grid">
+                    <!-- Fresh Produce -->
+                    <div class="category-card">
+                        <div class="category-header">
+                            <div class="category-icon" style="color: #4CAF50; background: #E8F5E9;"><i class="fab fa-apple"></i></div>
+                            Fresh Produce
+                        </div>
+                        <div class="category-body">
+                            <div class="shopping-item">
+                                <label><input type="checkbox"> Organic Spinach</label>
+                                <span class="qty-badge">2 bags</span>
+                            </div>
+                            <div class="shopping-item">
+                                <label><input type="checkbox" checked> Avocados</label>
+                                <span class="qty-badge">3 units</span>
+                            </div>
+                            <div class="shopping-item">
+                                <label><input type="checkbox"> Cherry Tomatoes</label>
+                                <span class="qty-badge">2 pints</span>
+                            </div>
+                            <div class="shopping-item">
+                                <label><input type="checkbox"> Red Onions</label>
+                                <span class="qty-badge">2 large</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Dairy & Eggs -->
+                    <div class="category-card">
+                        <div class="category-header">
+                            <div class="category-icon" style="color: #2196F3; background: #E3F2FD;"><i class="fas fa-cheese"></i></div>
+                            Dairy & Eggs
+                        </div>
+                        <div class="category-body">
+                            <div class="shopping-item">
+                                <label><input type="checkbox"> Greek Yogurt</label>
+                                <span class="qty-badge">32 oz</span>
+                            </div>
+                            <div class="shopping-item">
+                                <label><input type="checkbox" checked> Almond Milk</label>
+                                <span class="qty-badge">1 gallon</span>
+                            </div>
+                            <div class="shopping-item">
+                                <label><input type="checkbox"> Feta Cheese</label>
+                                <span class="qty-badge">1 block</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Protein -->
+                    <div class="category-card">
+                        <div class="category-header">
+                            <div class="category-icon" style="color: #F44336; background: #FFEBEE;"><i class="fas fa-drumstick-bite"></i></div>
+                            Protein
+                        </div>
+                        <div class="category-body">
+                            <div class="shopping-item">
+                                <label><input type="checkbox"> Chicken Breast</label>
+                                <span class="qty-badge">2 lbs</span>
+                            </div>
+                            <div class="shopping-item">
+                                <label><input type="checkbox"> Atlantic Salmon</label>
+                                <span class="qty-badge">2 fillets</span>
+                            </div>
+                            <div class="shopping-item">
+                                <label><input type="checkbox"> Tofu (Firm)</label>
+                                <span class="qty-badge">2 blocks</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Pantry & Grains -->
+                    <div class="category-card">
+                        <div class="category-header">
+                            <div class="category-icon" style="color: #FF9800; background: #FFF3E0;"><i class="fas fa-seedling"></i></div>
+                            Pantry & Grains
+                        </div>
+                        <div class="category-body">
+                            <div class="shopping-item">
+                                <label><input type="checkbox"> Quinoa</label>
+                                <span class="qty-badge">1 lb bag</span>
+                            </div>
+                            <div class="shopping-item">
+                                <label><input type="checkbox"> Olive Oil</label>
+                                <span class="qty-badge">1 bottle</span>
+                            </div>
+                            <div class="shopping-item">
+                                <label><input type="checkbox"> Black Beans</label>
+                                <span class="qty-badge">2 cans</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <aside class="summary-area">
+                <div class="order-summary-card">
+                    <div class="order-summary-header">
+                        <i class="fas fa-shopping-cart"></i> ORDER SUMMARY
+                    </div>
+                    
+                    <div class="summary-cost">
+                        <span>Estimated Total Cost</span>
+                        <h2>RM 85.50</h2>
+                        <span class="items-badge">17 Items Total</span>
+                    </div>
+
+                    <div class="summary-row">
+                        <span>Subtotal</span>
+                        <strong>RM 78.00</strong>
+                    </div>
+                    <div class="summary-row">
+                        <span>Est. Tax (10%)</span>
+                        <strong>RM 7.50</strong>
+                    </div>
+                    
+                    <div class="summary-total">
+                        <span>Total</span>
+                        <span>RM 85.50</span>
+                    </div>
+
+                    <button class="btn-mobile-app">Send to Mobile App</button>
+                    <p class="summary-note">Prices are estimates based on local supermarket averages and may vary by location.</p>
+                </div>
+
+                <div class="smart-tip-card">
+                    <div class="smart-tip-icon"><i class="fas fa-lightbulb"></i></div>
+                    <div class="smart-tip-content">
+                        <h4>Smart Tip</h4>
+                        <p>Buy spinach and tomatoes in bulk to save RM 4.50 this week. They can be used for both the Buddha Bowl and Salad.</p>
+                    </div>
+                </div>
+            </aside>
+        </div>
+
+        <section class="planned-recipes">
+            <div class="planned-header">
+                <div>
+                    <h3>Planned Recipes</h3>
+                    <p style="margin:0;">Generated from your weekly plan</p>
+                </div>
+                <a href="meal-planner.html" class="add-more-link">Add More</a>
+            </div>
+
+            <div class="planned-grid">
+                <div class="planned-card">
+                    <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=160&h=160&fit=crop" alt="Quinoa Bowl">
+                    <div>
+                        <h4 style="font-size:1rem; margin-bottom:0.25rem;">Quinoa Buddha Bowl</h4>
+                        <div style="font-size:0.8rem; color:var(--text-muted);"><i class="far fa-clock" style="color: #4CAF50;"></i> 20 min &nbsp;&nbsp; <span style="font-weight:bold; color:var(--primary-orange);">RM</span> 15</div>
+                    </div>
+                </div>
+
+                <div class="planned-card">
+                    <img src="https://images.unsplash.com/photo-1467003909585-2f8a72700288?w=160&h=160&fit=crop" alt="Salmon">
+                    <div>
+                        <h4 style="font-size:1rem; margin-bottom:0.25rem;">Honey Garlic Salmon</h4>
+                        <div style="font-size:0.8rem; color:var(--text-muted);"><i class="far fa-clock" style="color: #4CAF50;"></i> 25 min &nbsp;&nbsp; <span style="font-weight:bold; color:var(--primary-orange);">RM</span> 28</div>
+                    </div>
+                </div>
+
+                <div class="planned-card">
+                    <img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=160&h=160&fit=crop" alt="Salad">
+                    <div>
+                        <h4 style="font-size:1rem; margin-bottom:0.25rem;">Mediterranean Salad</h4>
+                        <div style="font-size:0.8rem; color:var(--text-muted);"><i class="far fa-clock" style="color: #4CAF50;"></i> 15 min &nbsp;&nbsp; <span style="font-weight:bold; color:var(--primary-orange);">RM</span> 12</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-grid">
+            <div class="footer-col">
+                <h4 class="logo">NutriPlan</h4>
+                <p>Making healthy eating simple and accessible for the modern lifestyle. Plan, cook, and thrive.</p>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                </div>
+            </div>
+
+            <div class="footer-col">
+                <h4>App</h4>
+                <ul class="footer-links">
+                    <li><a href="recipes.html">Recipes</a></li>
+                    <li><a href="meal-planner.html">Meal Planner</a></li>
+                    <li><a href="shopping-list.html">Shopping List</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h4>Support</h4>
+                <ul class="footer-links">
+                    <li><a href="#">Contact Us</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Terms of Service</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h4>Stay Healthy</h4>
+                <p>Get weekly recipes and health tips.</p>
+                <form class="newsletter-form">
+                    <input type="email" placeholder="Email address" required>
+                    <button type="submit">Join</button>
+                </form>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 NutriPlan. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>

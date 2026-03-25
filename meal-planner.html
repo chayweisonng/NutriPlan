@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NutriPlan - Weekly Meal Planner</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="nav-container">
+            <div class="nav-brand">
+                <button class="mobile-menu-btn" id="mobile-menu-btn">
+                    <i class="fas fa-bars"></i>
+                </button>
+                <a href="home.html" class="logo">NutriPlan</a>
+            </div>
+            <nav>
+                <ul class="nav-links" id="nav-links">
+                    <li><a href="home.html">Home</a></li>
+                    <li><a href="recipes.html">Recipes</a></li>
+                    <li><a href="meal-planner.html" class="active">Meal Planner</a></li>
+                    <li><a href="shopping-list.html">Shopping List</a></li>
+                </ul>
+            </nav>
+
+            <div class="user-profile">
+                <span class="user-name">Healthy Eater</span>
+                <img src="https://i.pravatar.cc/100?img=1" alt="Profile" class="avatar">
+            </div>
+        </div>
+    </header>
+
+    <main class="planner-layout">
+        <div class="planner-header-bar">
+            <!-- Top row on mobile & desktop -->
+            <div class="planner-top-row">
+                <div class="planner-title">
+                    <h1><i class="far fa-calendar-alt"></i> <span class="title-long">Weekly Meal Planner</span><span class="title-short">Weekly Planner</span></h1>
+                </div>
+                
+                <div class="date-selector">
+                    <button><i class="fas fa-chevron-left"></i></button>
+                    <span class="date-long">March 23 - March 29, 2026</span>
+                    <span class="date-short">MAR 23 - 29</span>
+                    <button><i class="fas fa-chevron-right"></i></button>
+                </div>
+            </div>
+
+            <!-- Summary card on mobile -->
+            <div class="planner-summary-card">
+                <div class="plan-summary">
+                    <span class="summary-label">PLAN SUMMARY</span>
+                    <strong class="summary-stats">4 Meals &bull; <span style="color:var(--primary-green);">1,560</span> Total Cal</strong>
+                </div>
+                
+                <div class="planner-actions">
+                    <button class="btn btn-action-pill"><i class="fas fa-share-alt"></i> Share</button>
+                    <button class="btn btn-action-pill"><i class="fas fa-print"></i> Print</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="planner-grid-wrapper">
+            <div class="planner-grid">
+                <!-- Row Headers -->
+                <div class="meal-labels-col">
+                    <div class="planner-header-cell"></div>
+                    <div class="planner-cell">BREAKFAST</div>
+                    <div class="planner-cell">LUNCH</div>
+                    <div class="planner-cell">DINNER</div>
+                </div>
+
+                <!-- Monday -->
+                <div class="day-col">
+                    <div class="planner-header-cell">
+                        <span class="desktop-day-name">MON</span>
+                        <div class="mobile-day-card">
+                            <div class="mobile-day-icon">
+                                <span>MON</span>
+                                <strong>23</strong>
+                            </div>
+                            <div class="mobile-day-info">
+                                <h4>Monday</h4>
+                                <p>2 Meals Planned</p>
+                            </div>
+                            <i class="fas fa-chevron-right mobile-day-chevron"></i>
+                        </div>
+                    </div>
+                    
+                    <div class="planner-cell" data-meal="BREAKFAST">
+                        <div class="slot-filled">
+                            <div class="slot-img">
+                                <span class="slot-badge">320 cal</span>
+                                <img src="https://images.unsplash.com/photo-1525351484163-7529414344d8?w=200&h=200&fit=crop" alt="Avocado Toast">
+                            </div>
+                            <div class="slot-content">
+                                <h5>Avocado Toast with Poached Egg</h5>
+                                <div class="slot-meta">
+                                    <span><i class="far fa-clock"></i> 15m</span>
+                                    <span style="color:var(--primary-green);"><i class="fas fa-circle" style="font-size:0.5rem;"></i> Easy</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="planner-cell" data-meal="LUNCH">
+                        <div class="slot-filled">
+                            <div class="slot-img">
+                                <span class="slot-badge">380 cal</span>
+                                <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=200&h=200&fit=crop" alt="Buddha Bowl">
+                            </div>
+                            <div class="slot-content">
+                                <h5>Quinoa Buddha Bowl</h5>
+                                <div class="slot-meta">
+                                    <span><i class="far fa-clock"></i> 20m</span>
+                                    <span style="color:var(--primary-green);"><i class="fas fa-circle" style="font-size:0.5rem;"></i> Easy</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="planner-cell" data-meal="DINNER">
+                        <div class="slot-empty"><i class="fas fa-plus"></i> &nbsp;ADD</div>
+                    </div>
+                </div>
+
+                <!-- Tuesday -->
+                <div class="day-col">
+                    <div class="planner-header-cell">
+                        <span class="desktop-day-name">TUE</span>
+                        <div class="mobile-day-card">
+                            <div class="mobile-day-icon">
+                                <span>TUE</span>
+                                <strong>24</strong>
+                            </div>
+                            <div class="mobile-day-info">
+                                <h4>Tuesday</h4>
+                                <p>1 Meal Planned</p>
+                            </div>
+                            <i class="fas fa-chevron-right mobile-day-chevron"></i>
+                        </div>
+                    </div>
+                    <div class="planner-cell" data-meal="BREAKFAST"><div class="slot-empty"><i class="fas fa-plus"></i> &nbsp;ADD</div></div>
+                    <div class="planner-cell" data-meal="LUNCH"><div class="slot-empty"><i class="fas fa-plus"></i> &nbsp;ADD</div></div>
+                    <div class="planner-cell" data-meal="DINNER">
+                        <div class="slot-filled">
+                            <div class="slot-img">
+                                <span class="slot-badge">450 cal</span>
+                                <img src="https://images.unsplash.com/photo-1467003909585-2f8a72700288?w=200&h=200&fit=crop" alt="Grilled Salmon">
+                            </div>
+                            <div class="slot-content">
+                                <h5>Grilled Salmon with Asparagus</h5>
+                                <div class="slot-meta">
+                                    <span><i class="far fa-clock"></i> 25m</span>
+                                    <span style="color:var(--primary-green);"><i class="fas fa-circle" style="font-size:0.5rem;"></i> Easy</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Wednesday -->
+                <div class="day-col active">
+                    <div class="planner-header-cell">
+                        <span class="desktop-day-name">WED</span>
+                        <div class="mobile-day-card">
+                            <div class="mobile-day-icon">
+                                <span>WED</span>
+                                <strong>25</strong>
+                            </div>
+                            <div class="mobile-day-info">
+                                <h4>Wednesday</h4>
+                                <p>1 Meal Planned</p>
+                            </div>
+                            <i class="fas fa-chevron-right mobile-day-chevron"></i>
+                        </div>
+                    </div>
+                    <div class="planner-cell" data-meal="BREAKFAST"><div class="slot-empty"><i class="fas fa-plus"></i> &nbsp;ADD</div></div>
+                    <div class="planner-cell" data-meal="LUNCH">
+                        <div class="slot-filled">
+                            <div class="slot-img">
+                                <span class="slot-badge">410 cal</span>
+                                <img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=200&h=200&fit=crop" alt="Pasta Salad">
+                            </div>
+                            <div class="slot-content">
+                                <h5>Mediterranean Pasta Salad</h5>
+                                <div class="slot-meta">
+                                    <span><i class="far fa-clock"></i> 15m</span>
+                                    <span style="color:var(--primary-green);"><i class="fas fa-circle" style="font-size:0.5rem;"></i> Easy</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="planner-cell" data-meal="DINNER"><div class="slot-empty"><i class="fas fa-plus"></i> &nbsp;ADD</div></div>
+                </div>
+
+                <!-- Thursday -->
+                <div class="day-col">
+                    <div class="planner-header-cell">
+                        <span class="desktop-day-name">THU</span>
+                        <div class="mobile-day-card">
+                            <div class="mobile-day-icon">
+                                <span>THU</span>
+                                <strong>26</strong>
+                            </div>
+                            <div class="mobile-day-info">
+                                <h4>Thursday</h4>
+                                <p>0 Meals Planned</p>
+                            </div>
+                            <i class="fas fa-chevron-right mobile-day-chevron"></i>
+                        </div>
+                    </div>
+                    <div class="planner-cell" data-meal="BREAKFAST"><div class="slot-empty"><i class="fas fa-plus"></i> &nbsp;ADD</div></div>
+                    <div class="planner-cell" data-meal="LUNCH"><div class="slot-empty"><i class="fas fa-plus"></i> &nbsp;ADD</div></div>
+                    <div class="planner-cell" data-meal="DINNER"><div class="slot-empty"><i class="fas fa-plus"></i> &nbsp;ADD</div></div>
+                </div>
+
+                <!-- Friday -->
+                <div class="day-col">
+                    <div class="planner-header-cell">
+                        <span class="desktop-day-name">FRI</span>
+                        <div class="mobile-day-card">
+                            <div class="mobile-day-icon">
+                                <span>FRI</span>
+                                <strong>27</strong>
+                            </div>
+                            <div class="mobile-day-info">
+                                <h4>Friday</h4>
+                                <p>0 Meals Planned</p>
+                            </div>
+                            <i class="fas fa-chevron-right mobile-day-chevron"></i>
+                        </div>
+                    </div>
+                    <div class="planner-cell" data-meal="BREAKFAST"><div class="slot-empty"><i class="fas fa-plus"></i> &nbsp;ADD</div></div>
+                    <div class="planner-cell" data-meal="LUNCH"><div class="slot-empty"><i class="fas fa-plus"></i> &nbsp;ADD</div></div>
+                    <div class="planner-cell" data-meal="DINNER"><div class="slot-empty"><i class="fas fa-plus"></i> &nbsp;ADD</div></div>
+                </div>
+
+                <!-- Saturday -->
+                <div class="day-col">
+                    <div class="planner-header-cell">
+                        <span class="desktop-day-name">SAT</span>
+                        <div class="mobile-day-card">
+                            <div class="mobile-day-icon">
+                                <span>SAT</span>
+                                <strong>28</strong>
+                            </div>
+                            <div class="mobile-day-info">
+                                <h4>Saturday</h4>
+                                <p>0 Meals Planned</p>
+                            </div>
+                            <i class="fas fa-chevron-right mobile-day-chevron"></i>
+                        </div>
+                    </div>
+                    <div class="planner-cell" data-meal="BREAKFAST"><div class="slot-empty"><i class="fas fa-plus"></i> &nbsp;ADD</div></div>
+                    <div class="planner-cell" data-meal="LUNCH"><div class="slot-empty"><i class="fas fa-plus"></i> &nbsp;ADD</div></div>
+                    <div class="planner-cell" data-meal="DINNER"><div class="slot-empty"><i class="fas fa-plus"></i> &nbsp;ADD</div></div>
+                </div>
+
+                <!-- Sunday -->
+                <div class="day-col">
+                    <div class="planner-header-cell">
+                        <span class="desktop-day-name">SUN</span>
+                        <div class="mobile-day-card">
+                            <div class="mobile-day-icon">
+                                <span>SUN</span>
+                                <strong>29</strong>
+                            </div>
+                            <div class="mobile-day-info">
+                                <h4>Sunday</h4>
+                                <p>0 Meals Planned</p>
+                            </div>
+                            <i class="fas fa-chevron-right mobile-day-chevron"></i>
+                        </div>
+                    </div>
+                    <div class="planner-cell" data-meal="BREAKFAST"><div class="slot-empty"><i class="fas fa-plus"></i> &nbsp;ADD</div></div>
+                    <div class="planner-cell" data-meal="LUNCH"><div class="slot-empty"><i class="fas fa-plus"></i> &nbsp;ADD</div></div>
+                    <div class="planner-cell" data-meal="DINNER"><div class="slot-empty"><i class="fas fa-plus"></i> &nbsp;ADD</div></div>
+                </div>
+            </div>
+        </div>
+
+        <div class="insights-grid">
+            <div class="insight-card insight-green">
+                <div class="icon"><i class="fas fa-fire-alt"></i></div>
+                <div>
+                    <h4>Nutrition Insight</h4>
+                    <p>You're hitting 85% of your protein goal this week. Great job!</p>
+                </div>
+            </div>
+            
+            <div class="insight-card insight-yellow">
+                <div class="icon"><i class="far fa-clock"></i></div>
+                <div>
+                    <h4>Time Saver</h4>
+                    <p>Batch prep Mediterranean Pasta on Sunday to save 45 mins this week.</p>
+                </div>
+            </div>
+
+            <div class="insight-card insight-white">
+                <div class="icon"><i class="fas fa-cloud-download-alt"></i></div>
+                <div>
+                    <h4>Sync Calendar</h4>
+                    <p>Export your meal schedule to Google or Apple Calendar for alerts.</p>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-grid">
+            <div class="footer-col">
+                <h4 class="logo">NutriPlan</h4>
+                <p>Making healthy eating simple and accessible for the modern lifestyle. Plan, cook, and thrive.</p>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                </div>
+            </div>
+
+            <div class="footer-col">
+                <h4>App</h4>
+                <ul class="footer-links">
+                    <li><a href="recipes.html">Recipes</a></li>
+                    <li><a href="meal-planner.html">Meal Planner</a></li>
+                    <li><a href="shopping-list.html">Shopping List</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h4>Support</h4>
+                <ul class="footer-links">
+                    <li><a href="#">Contact Us</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Terms of Service</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h4>Stay Healthy</h4>
+                <p>Get weekly recipes and health tips.</p>
+                <form class="newsletter-form">
+                    <input type="email" placeholder="Email address" required>
+                    <button type="submit">Join</button>
+                </form>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 NutriPlan. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>

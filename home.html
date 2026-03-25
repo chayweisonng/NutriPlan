@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NutriPlan - Plan Healthy Meals in Minutes</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="nav-container">
+            <div class="nav-brand">
+                <button class="mobile-menu-btn" id="mobile-menu-btn">
+                    <i class="fas fa-bars"></i>
+                </button>
+                <a href="home.html" class="logo">NutriPlan</a>
+            </div>
+            <nav>
+                <ul class="nav-links" id="nav-links">
+                    <li><a href="home.html" class="active">Home</a></li>
+                    <li><a href="recipes.html">Recipes</a></li>
+                    <li><a href="meal-planner.html">Meal Planner</a></li>
+                    <li><a href="shopping-list.html">Shopping List</a></li>
+                </ul>
+            </nav>
+
+            <div class="user-profile">
+                <span class="user-name">Healthy Eater</span>
+                <img src="https://i.pravatar.cc/100?img=1" alt="Profile" class="avatar">
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <h1>Plan Healthy Meals<br>in <span class="text-green">Minutes</span></h1>
+        <p>The all-in-one kitchen companion for busy people. Generate personalized recipes, sync your weekly planner, and get your shopping list instantly.</p>
+        <div class="hero-buttons">
+            <a href="meal-planner.html" class="btn btn-primary">Start Planning <i class="far fa-calendar-alt"></i></a>
+            <a href="recipes.html" class="btn btn-white">Browse Recipes</a>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features">
+        <div class="features-header">
+            <h2>Your Path to Better Health</h2>
+            <p class="text-muted text-center" style="max-width: 600px; margin: 0 auto;">We've streamlined the entire process from inspiration to table, so you can focus on what matters.</p>
+        </div>
+
+        <div class="features-grid">
+            <div class="feature-card">
+                <span class="feature-number">01</span>
+                <div class="feature-icon-wrapper">
+                    <i class="fas fa-search"></i>
+                </div>
+                <h3>Discover Recipes</h3>
+                <p>Browse thousands of healthy, nutritionist-approved recipes tailored to your diet.</p>
+            </div>
+
+            <div class="feature-card">
+                <span class="feature-number">02</span>
+                <div class="feature-icon-wrapper">
+                    <i class="far fa-calendar-check"></i>
+                </div>
+                <h3>Schedule Weekly</h3>
+                <p>Drag and drop your favorites into our interactive meal planner for total organization.</p>
+            </div>
+
+            <div class="feature-card">
+                <span class="feature-number">03</span>
+                <div class="feature-icon-wrapper">
+                    <i class="fas fa-shopping-bag"></i>
+                </div>
+                <h3>Generate List</h3>
+                <p>Get an automated shopping list categorized by aisle to save time and money.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Recommendations Section -->
+    <section class="recommendations">
+        <div class="section-header">
+            <div>
+                <h2>Today's Recommendations</h2>
+                <p class="text-muted">Hand-picked nutritious meals for your active lifestyle.</p>
+            </div>
+            <a href="recipes.html" class="explore-link">Explore Recipe Library <i class="fas fa-arrow-right"></i></a>
+        </div>
+
+        <div class="recipe-grid">
+            <!-- Recipe Card 1 -->
+            <div class="recipe-card">
+                <div class="recipe-img-container">
+                    <span class="badge">Breakfast</span>
+                    <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=500&h=400&fit=crop" alt="Avocado Quinoa Power Bowl">
+                </div>
+                <div class="recipe-content">
+                    <h4>Avocado Quinoa Power Bowl</h4>
+                    <div class="recipe-meta">
+                        <div class="meta-item"><i class="far fa-clock"></i> 20m</div>
+                        <div class="meta-item"><span class="icon" style="font-weight:bold;">RM</span> 10</div>
+                        <div class="meta-item"><i class="fas fa-fire-alt"></i> 450 kcal</div>
+                    </div>
+                    <a href="recipe-detail.html" class="view-recipe">View Recipe <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+
+            <!-- Recipe Card 2 -->
+            <div class="recipe-card">
+                <div class="recipe-img-container">
+                    <span class="badge">Dinner</span>
+                    <img src="https://images.unsplash.com/photo-1467003909585-2f8a72700288?w=500&h=400&fit=crop" alt="Honey Garlic Glazed Salmon">
+                </div>
+                <div class="recipe-content">
+                    <h4>Honey Garlic Glazed Salmon</h4>
+                    <div class="recipe-meta">
+                        <div class="meta-item"><i class="far fa-clock"></i> 25m</div>
+                        <div class="meta-item"><span class="icon" style="font-weight:bold;">RM</span> 18</div>
+                        <div class="meta-item"><i class="fas fa-fire-alt"></i> 580 kcal</div>
+                    </div>
+                    <a href="recipe-detail.html" class="view-recipe">View Recipe <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+
+            <!-- Recipe Card 3 -->
+            <div class="recipe-card">
+                <div class="recipe-img-container">
+                    <span class="badge">Lunch</span>
+                    <img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=500&h=400&fit=crop" alt="Mediterranean Chickpea Salad">
+                </div>
+                <div class="recipe-content">
+                    <h4>Mediterranean Chickpea Salad</h4>
+                    <div class="recipe-meta">
+                        <div class="meta-item"><i class="far fa-clock"></i> 15m</div>
+                        <div class="meta-item"><span class="icon" style="font-weight:bold;">RM</span> 8</div>
+                        <div class="meta-item"><i class="fas fa-fire-alt"></i> 320 kcal</div>
+                    </div>
+                    <a href="recipe-detail.html" class="view-recipe">View Recipe <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+
+            <!-- Recipe Card 4 -->
+            <div class="recipe-card">
+                <div class="recipe-img-container">
+                    <span class="badge">Comfort</span>
+                    <img src="https://images.unsplash.com/photo-1547592180-85f173990554?w=500&h=400&fit=crop" alt="Sweet Potato Turmeric Soup">
+                </div>
+                <div class="recipe-content">
+                    <h4>Sweet Potato Turmeric Soup</h4>
+                    <div class="recipe-meta">
+                        <div class="meta-item"><i class="far fa-clock"></i> 40m</div>
+                        <div class="meta-item"><span class="icon" style="font-weight:bold;">RM</span> 6</div>
+                        <div class="meta-item"><i class="fas fa-fire-alt"></i> 290 kcal</div>
+                    </div>
+                    <a href="recipe-detail.html" class="view-recipe">View Recipe <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-grid">
+            <div class="footer-col">
+                <h4 class="logo">NutriPlan</h4>
+                <p>Making healthy eating simple and accessible for the modern lifestyle. Plan, cook, and thrive.</p>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                </div>
+            </div>
+
+            <div class="footer-col">
+                <h4>App</h4>
+                <ul class="footer-links">
+                    <li><a href="recipes.html">Recipes</a></li>
+                    <li><a href="meal-planner.html">Meal Planner</a></li>
+                    <li><a href="shopping-list.html">Shopping List</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h4>Support</h4>
+                <ul class="footer-links">
+                    <li><a href="#">Contact Us</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Terms of Service</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h4>Stay Healthy</h4>
+                <p>Get weekly recipes and health tips.</p>
+                <form class="newsletter-form">
+                    <input type="email" placeholder="Email address" required>
+                    <button type="submit">Join</button>
+                </form>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 NutriPlan. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>

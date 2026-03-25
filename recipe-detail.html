@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NutriPlan - Harvest Quinoa Buddha Bowl</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="nav-container">
+            <div class="nav-brand">
+                <button class="mobile-menu-btn" id="mobile-menu-btn">
+                    <i class="fas fa-bars"></i>
+                </button>
+                <a href="home.html" class="logo">NutriPlan</a>
+            </div>
+            <nav>
+                <ul class="nav-links" id="nav-links">
+                    <li><a href="home.html">Home</a></li>
+                    <li><a href="recipes.html" class="active">Recipes</a></li>
+                    <li><a href="meal-planner.html">Meal Planner</a></li>
+                    <li><a href="shopping-list.html">Shopping List</a></li>
+                </ul>
+            </nav>
+
+            <div class="user-profile">
+                <span class="user-name">Healthy Eater</span>
+                <img src="https://i.pravatar.cc/100?img=1" alt="Profile" class="avatar">
+            </div>
+        </div>
+    </header>
+
+    <main class="recipe-detail-layout">
+        <div class="breadcrumb-bar">
+            <div class="breadcrumbs">
+                <a href="home.html">Home</a> <span><i class="fas fa-chevron-right" style="font-size:0.7rem;"></i></span>
+                <a href="recipes.html">Recipes</a> <span><i class="fas fa-chevron-right" style="font-size:0.7rem;"></i></span>
+                <strong>Buddha Bowl</strong>
+            </div>
+            <div class="action-buttons">
+                <button class="btn btn-white"><i class="fas fa-print"></i> Print</button>
+                <button class="btn btn-white"><i class="far fa-heart"></i> Save</button>
+                <button class="btn btn-primary"><i class="fas fa-plus"></i> Add to Planner</button>
+            </div>
+        </div>
+
+        <div class="recipe-header-title">
+            <span class="tag" style="background-color: #E8F5E9; color: var(--secondary-green); font-weight: bold;">Healthy Lunch</span>
+            <div style="margin-top: 1rem;">
+                <h1>Harvest Quinoa Buddha Bowl</h1>
+                <span class="badge badge-secondary badge-title" style="color: var(--primary-orange); border-color: var(--primary-orange);">RM 10</span>
+            </div>
+            <p>A nutrient-dense combination of fluffy quinoa, roasted sweet potatoes, and fresh greens, drizzled with a creamy tahini lemon dressing. Perfect for meal prep and high-energy days.</p>
+        </div>
+
+        <div class="recipe-hero-split">
+            <div class="recipe-hero-img">
+                <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=1000&h=600&fit=crop" alt="Harvest Quinoa Buddha Bowl">
+            </div>
+            
+            <div class="stats-card">
+                <div class="stats-grid">
+                    <div class="stat-item">
+                        <i class="far fa-clock"></i>
+                        <span>PREP TIME</span>
+                        <strong>15 min</strong>
+                    </div>
+                    <div class="stat-item">
+                        <i class="fas fa-chart-line"></i>
+                        <span>DIFFICULTY</span>
+                        <strong>Medium</strong>
+                    </div>
+                    <div class="stat-item">
+                        <i class="fas fa-user-friends"></i>
+                        <span>SERVINGS</span>
+                        <strong>2 Persons</strong>
+                    </div>
+                    <div class="stat-item">
+                        <i class="fas fa-fire-alt"></i>
+                        <span>CALORIES</span>
+                        <strong>480 kcal</strong>
+                    </div>
+                </div>
+                
+                <div class="quick-notes">
+                    <h4>Quick Notes <i class="far fa-check-circle"></i></h4>
+                    <p>Best enjoyed fresh, but roasted components can be stored in the fridge for up to 4 days for quick assembly.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="recipe-content-split">
+            <div class="sidebar-wrapper">
+                <div class="ingredients-card">
+                    <h3>Ingredients <span>8 items</span></h3>
+                    <ul class="ingredient-list">
+                        <li>
+                            <label>
+                                <input type="checkbox">
+                                <span>1 cup Quinoa (rinsed)</span>
+                            </label>
+                        </li>
+                        <li>
+                            <label>
+                                <input type="checkbox">
+                                <span>2 cups Baby Spinach</span>
+                            </label>
+                        </li>
+                        <li>
+                            <label>
+                                <input type="checkbox">
+                                <span>1/2 Roasted Sweet Potato (cubed)</span>
+                            </label>
+                        </li>
+                        <li>
+                            <label>
+                                <input type="checkbox">
+                                <span>1/4 cup Chickpeas (canned or cooked)</span>
+                            </label>
+                        </li>
+                        <li>
+                            <label>
+                                <input type="checkbox">
+                                <span>1/2 Avocado (sliced)</span>
+                            </label>
+                        </li>
+                        <li>
+                            <label>
+                                <input type="checkbox">
+                                <span>2 tbsp Tahini Dressing</span>
+                            </label>
+                        </li>
+                        <li>
+                            <label>
+                                <input type="checkbox">
+                                <span>1 tsp Black Sesame Seeds</span>
+                            </label>
+                        </li>
+                        <li>
+                            <label>
+                                <input type="checkbox">
+                                <span>Lemon wedge for garnish</span>
+                            </label>
+                        </li>
+                    </ul>
+                    <a href="shopping-list.html" class="btn-text-green"><i class="fas fa-shopping-cart"></i> Add to Shopping List</a>
+                </div>
+
+                <div class="nutrition-card">
+                    <div class="nutrition-header">
+                        <h3>Nutrition Facts</h3>
+                        <p>Estimated per serving</p>
+                    </div>
+                    <div class="nutrition-grid">
+                        <div class="nutrition-item">
+                            <span>PROTEIN</span>
+                            <strong>18<sub>g</sub></strong>
+                        </div>
+                        <div class="nutrition-item">
+                            <span>CARBS</span>
+                            <strong>64<sub>g</sub></strong>
+                        </div>
+                        <div class="nutrition-item">
+                            <span>FIBER</span>
+                            <strong>12<sub>g</sub></strong>
+                        </div>
+                        <div class="nutrition-item">
+                            <span>FATS</span>
+                            <strong>16<sub>g</sub></strong>
+                        </div>
+                    </div>
+                    <div class="nutrition-bar">
+                        <span class="daily-value-text">DAILY VALUE</span>
+                        <span class="total-text">24% Total</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="instructions">
+                <h3><i class="far fa-play-circle"></i> Cooking Instructions</h3>
+                
+                <div class="instruction-step">
+                    <div class="step-number">1</div>
+                    <div class="step-content">
+                        <h4>Prepare the Base</h4>
+                        <p>Cook quinoa in boiling water or vegetable broth for 15 minutes until fluffy. Drain any excess liquid and fluff with a fork.</p>
+                        <div class="step-tip">
+                            <i class="fas fa-info-circle"></i>
+                            <div>Tip: Rinsing quinoa under cold water for 30 seconds removes the natural coating (saponin) that can make it taste bitter.</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="instruction-step">
+                    <div class="step-number">2</div>
+                    <div class="step-content">
+                        <h4>Roast the Vegetables</h4>
+                        <p>Toss cubed sweet potatoes in olive oil and salt. Roast at 400°F (200°C) for 25 minutes until golden brown and tender.</p>
+                    </div>
+                </div>
+
+                <div class="instruction-step">
+                    <div class="step-number">3</div>
+                    <div class="step-content">
+                        <h4>Assemble the Bowl</h4>
+                        <p>Start with a bed of fresh baby spinach. Add the cooked quinoa in one section, followed by roasted sweet potatoes and chickpeas.</p>
+                    </div>
+                </div>
+
+                <div class="instruction-step">
+                    <div class="step-number">4</div>
+                    <div class="step-content">
+                        <h4>Add Toppings & Garnish</h4>
+                        <p>Place sliced avocado on top. Drizzle generously with tahini dressing and sprinkle with black sesame seeds.</p>
+                    </div>
+                </div>
+
+                <div class="recipe-tags">
+                    <span class="text-muted">Tags:</span>
+                    <span class="tag">Vegan</span>
+                    <span class="tag">Gluten-Free</span>
+                    <span class="tag">Low-Sugar</span>
+                    <span class="tag">High-Fiber</span>
+                    <span class="tag">Meal Prep</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="related-recipes">
+            <div class="section-header">
+                <h2>Related Recipes</h2>
+                <a href="recipes.html" class="explore-link">View Library <i class="fas fa-arrow-right"></i></a>
+            </div>
+            
+            <div class="recipe-grid">
+                <!-- Card 1 -->
+                <div class="recipe-card">
+                    <div class="recipe-img-container" style="height:180px;">
+                        <img src="https://images.unsplash.com/photo-1540189549336-e6e99c3679fe?w=500&h=400&fit=crop" alt="Chickpea Salad">
+                    </div>
+                    <div class="recipe-content">
+                        <div style="font-size:0.8rem; color:var(--text-muted); margin-bottom:0.5rem;"><i class="far fa-clock"></i> 15 MIN</div>
+                        <h4 style="margin:0;">Mediterranean Chickpea Salad</h4>
+                    </div>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="recipe-card">
+                    <div class="recipe-img-container" style="height:180px;">
+                        <img src="https://images.unsplash.com/photo-1467003909585-2f8a72700288?w=500&h=400&fit=crop" alt="Asparagus">
+                    </div>
+                    <div class="recipe-content">
+                        <div style="font-size:0.8rem; color:var(--text-muted); margin-bottom:0.5rem;"><i class="far fa-clock"></i> 20 MIN</div>
+                        <h4 style="margin:0;">Zesty Lemon Asparagus</h4>
+                    </div>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="recipe-card">
+                    <div class="recipe-img-container" style="height:180px;">
+                        <img src="https://images.unsplash.com/photo-1512058564366-18510be2db19?w=500&h=400&fit=crop" alt="Tofu Bowl">
+                    </div>
+                    <div class="recipe-content">
+                        <div style="font-size:0.8rem; color:var(--text-muted); margin-bottom:0.5rem;"><i class="far fa-clock"></i> 35 MIN</div>
+                        <h4 style="margin:0;">Spicy Tofu Grain Bowl</h4>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <!-- ... Footer Content (same) ... -->
+        <div class="footer-grid">
+            <div class="footer-col">
+                <h4 class="logo">NutriPlan</h4>
+                <p>Making healthy eating simple and accessible for the modern lifestyle. Plan, cook, and thrive.</p>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                </div>
+            </div>
+
+            <div class="footer-col">
+                <h4>App</h4>
+                <ul class="footer-links">
+                    <li><a href="recipes.html">Recipes</a></li>
+                    <li><a href="meal-planner.html">Meal Planner</a></li>
+                    <li><a href="shopping-list.html">Shopping List</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h4>Support</h4>
+                <ul class="footer-links">
+                    <li><a href="#">Contact Us</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Terms of Service</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h4>Stay Healthy</h4>
+                <p>Get weekly recipes and health tips.</p>
+                <form class="newsletter-form">
+                    <input type="email" placeholder="Email address" required>
+                    <button type="submit">Join</button>
+                </form>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 NutriPlan. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>

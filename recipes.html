@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NutriPlan - Discover Recipes</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="nav-container">
+            <div class="nav-brand">
+                <button class="mobile-menu-btn" id="mobile-menu-btn">
+                    <i class="fas fa-bars"></i>
+                </button>
+                <a href="home.html" class="logo">NutriPlan</a>
+            </div>
+            <nav>
+                <ul class="nav-links" id="nav-links">
+                    <li><a href="home.html">Home</a></li>
+                    <li><a href="recipes.html" class="active">Recipes</a></li>
+                    <li><a href="meal-planner.html">Meal Planner</a></li>
+                    <li><a href="shopping-list.html">Shopping List</a></li>
+                </ul>
+            </nav>
+
+            <div class="user-profile">
+                <span class="user-name">Healthy Eater</span>
+                <img src="https://i.pravatar.cc/100?img=1" alt="Profile" class="avatar">
+            </div>
+        </div>
+    </header>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <h1>Discover Your Next Healthy Meal</h1>
+        <p class="text-muted">Explore hundreds of nutritionist-approved recipes tailored to your lifestyle and dietary needs.</p>
+        <div class="search-bar">
+            <i class="fas fa-search"></i>
+            <input type="text" placeholder="Search recipes, ingredients, or cuisines...">
+        </div>
+    </section>
+
+    <!-- Recipes Layout container -->
+    <main class="recipes-layout">
+        <!-- Sidebar Filters -->
+        <aside class="sidebar">
+            <div class="filter-header">
+                <i class="fas fa-sliders-h"></i> FILTERS
+            </div>
+
+            <div class="filter-section">
+                <div class="filter-group">
+                    <h4>Budget</h4>
+                    <label class="checkbox-label"><input type="checkbox"> Under RM10</label>
+                    <label class="checkbox-label"><input type="checkbox"> RM10 - RM25</label>
+                    <label class="checkbox-label"><input type="checkbox"> Over RM25</label>
+                </div>
+                
+                <div class="filter-group">
+                    <h4>Time</h4>
+                    <label class="checkbox-label"><input type="checkbox"> < 15 min</label>
+                    <label class="checkbox-label"><input type="checkbox"> 15 - 30 min</label>
+                    <label class="checkbox-label"><input type="checkbox"> 30 - 60 min</label>
+                    <label class="checkbox-label"><input type="checkbox"> 60+ min</label>
+                </div>
+
+                <div class="filter-group">
+                    <h4>Difficulty</h4>
+                    <label class="checkbox-label"><input type="checkbox"> Easy</label>
+                    <label class="checkbox-label"><input type="checkbox"> Medium</label>
+                    <label class="checkbox-label"><input type="checkbox"> Hard</label>
+                </div>
+
+                <div class="filter-group">
+                    <h4>Dietary</h4>
+                    <label class="checkbox-label"><input type="checkbox"> Vegan</label>
+                    <label class="checkbox-label"><input type="checkbox"> Vegetarian</label>
+                    <label class="checkbox-label"><input type="checkbox"> Gluten-Free</label>
+                    <label class="checkbox-label"><input type="checkbox"> Keto</label>
+                    <label class="checkbox-label"><input type="checkbox"> Paleo</label>
+                </div>
+            </div>
+
+            <button class="btn-reset">Reset All Filters</button>
+        </aside>
+
+        <!-- Main Results Area -->
+        <section class="results-area">
+            <div class="results-header">
+                <div class="results-count">Showing <strong>1-6 of 42</strong> recipes</div>
+                <div class="results-sort">
+                    <span class="text-muted">SORT BY:</span>
+                    <select>
+                        <option>Filter By Newer</option>
+                        <option>Filter By Older</option>
+                        <option>Price: Low to High</option>
+                        <option>Price: High to Low</option>
+                    </select>
+                </div>
+            </div>
+
+            <button class="btn btn-outline-green mobile-filter-btn"><i class="fas fa-filter"></i> Filter</button>
+
+            <div class="recipes-grid-main">
+                <!-- Card 1 -->
+                <a href="recipe-detail.html" class="recipe-card">
+                    <div class="recipe-img-container">
+                        <span class="badge badge-green badge-bottom-left">Salad</span>
+                        <button class="heart-btn outline"><i class="far fa-heart"></i></button>
+                        <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=500&h=400&fit=crop" alt="Salad">
+                    </div>
+                    <div class="recipe-content">
+                        <h4 style="margin-bottom:0.5rem;">Zesty Quinoa Salad with Roasted Chickpeas</h4>
+                        <div class="recipe-meta" style="margin-bottom:1rem; border:none; padding:0;">
+                            <div class="meta-item"><i class="far fa-clock"></i> 20m</div>
+                            <div class="meta-item"><i class="fas fa-fire-alt"></i> 340 kcal</div>
+                            <div class="meta-item"><span style="font-weight:bold; color:var(--primary-orange);">RM</span> 10</div>
+                            <span class="badge badge-secondary" style="position:static; margin-left:auto;">Easy</span>
+                        </div>
+                    </div>
+                    <button class="btn-add-planner"><i class="fas fa-plus"></i> Add to Planner</button>
+                </a>
+
+                <!-- Card 2 -->
+                <a href="recipe-detail.html" class="recipe-card">
+                    <div class="recipe-img-container">
+                        <span class="badge badge-green badge-bottom-left">Seafood</span>
+                        <button class="heart-btn outline"><i class="far fa-heart"></i></button>
+                        <img src="https://images.unsplash.com/photo-1467003909585-2f8a72700288?w=500&h=400&fit=crop" alt="Salmon">
+                    </div>
+                    <div class="recipe-content">
+                        <h4 style="margin-bottom:0.5rem;">Pan-Seared Salmon with Asparagus</h4>
+                        <div class="recipe-meta" style="margin-bottom:1rem; border:none; padding:0;">
+                            <div class="meta-item"><i class="far fa-clock"></i> 15m</div>
+                            <div class="meta-item"><i class="fas fa-fire-alt"></i> 420 kcal</div>
+                            <div class="meta-item"><span style="font-weight:bold; color:var(--primary-orange);">RM</span> 20</div>
+                            <span class="badge badge-secondary" style="position:static; margin-left:auto;">Medium</span>
+                        </div>
+                    </div>
+                    <button class="btn-add-planner"><i class="fas fa-plus"></i> Add to Planner</button>
+                </a>
+
+                <!-- Card 3 -->
+                <a href="recipe-detail.html" class="recipe-card">
+                    <div class="recipe-img-container">
+                        <span class="badge badge-green badge-bottom-left">Mexican</span>
+                        <button class="heart-btn outline"><i class="far fa-heart"></i></button>
+                        <img src="https://images.unsplash.com/photo-1551504734-5ee1c4a1479b?w=500&h=400&fit=crop" alt="Tacos">
+                    </div>
+                    <div class="recipe-content">
+                        <h4 style="margin-bottom:0.5rem;">Sweet Potato & Black Bean Tacos</h4>
+                        <div class="recipe-meta" style="margin-bottom:1rem; border:none; padding:0;">
+                            <div class="meta-item"><i class="far fa-clock"></i> 25m</div>
+                            <div class="meta-item"><i class="fas fa-fire-alt"></i> 380 kcal</div>
+                            <div class="meta-item"><span style="font-weight:bold; color:var(--primary-orange);">RM</span> 5</div>
+                            <span class="badge badge-secondary" style="position:static; margin-left:auto;">Easy</span>
+                        </div>
+                    </div>
+                    <button class="btn-add-planner"><i class="fas fa-plus"></i> Add to Planner</button>
+                </a>
+
+                <!-- Card 4 -->
+                <a href="recipe-detail.html" class="recipe-card">
+                    <div class="recipe-img-container">
+                        <span class="badge badge-green badge-bottom-left">Curry</span>
+                        <button class="heart-btn outline"><i class="far fa-heart"></i></button>
+                        <img src="https://images.unsplash.com/photo-1547592180-85f173990554?w=500&h=400&fit=crop" alt="Curry">
+                    </div>
+                    <div class="recipe-content">
+                        <h4 style="margin-bottom:0.5rem;">Creamy Coconut Lentil Curry</h4>
+                        <div class="recipe-meta" style="margin-bottom:1rem; border:none; padding:0;">
+                            <div class="meta-item"><i class="far fa-clock"></i> 40m</div>
+                            <div class="meta-item"><i class="fas fa-fire-alt"></i> 290 kcal</div>
+                            <div class="meta-item"><span style="font-weight:bold; color:var(--primary-orange);">RM</span> 5</div>
+                            <span class="badge badge-secondary" style="position:static; margin-left:auto;">Easy</span>
+                        </div>
+                    </div>
+                    <button class="btn-add-planner"><i class="fas fa-plus"></i> Add to Planner</button>
+                </a>
+
+                <!-- Card 5 -->
+                <a href="recipe-detail.html" class="recipe-card">
+                    <div class="recipe-img-container">
+                        <span class="badge badge-green badge-bottom-left">Mediterranean</span>
+                        <button class="heart-btn outline"><i class="far fa-heart"></i></button>
+                        <img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=500&h=400&fit=crop" alt="Stuffed Peppers">
+                    </div>
+                    <div class="recipe-content">
+                        <h4 style="margin-bottom:0.5rem;">Mediterranean Stuffed Bell Peppers</h4>
+                        <div class="recipe-meta" style="margin-bottom:1rem; border:none; padding:0;">
+                            <div class="meta-item"><i class="far fa-clock"></i> 45m</div>
+                            <div class="meta-item"><i class="fas fa-fire-alt"></i> 310 kcal</div>
+                            <div class="meta-item"><span style="font-weight:bold; color:var(--primary-orange);">RM</span> 8</div>
+                            <span class="badge badge-secondary" style="position:static; margin-left:auto;">Medium</span>
+                        </div>
+                    </div>
+                    <button class="btn-add-planner"><i class="fas fa-plus"></i> Add to Planner</button>
+                </a>
+
+                <!-- Card 6 -->
+                <a href="recipe-detail.html" class="recipe-card">
+                    <div class="recipe-img-container">
+                        <span class="badge badge-green badge-bottom-left">Stir-Fry</span>
+                        <button class="heart-btn outline"><i class="far fa-heart"></i></button>
+                        <img src="https://images.unsplash.com/photo-1512058564366-18510be2db19?w=500&h=400&fit=crop" alt="Tofu Stir-fry">
+                    </div>
+                    <div class="recipe-content">
+                        <h4 style="margin-bottom:0.5rem;">Tofu Stir-Fry with Ginger and Garlic</h4>
+                        <div class="recipe-meta" style="margin-bottom:1rem; border:none; padding:0;">
+                            <div class="meta-item"><i class="far fa-clock"></i> 15m</div>
+                            <div class="meta-item"><i class="fas fa-fire-alt"></i> 250 kcal</div>
+                            <div class="meta-item"><span style="font-weight:bold; color:var(--primary-orange);">RM</span> 5</div>
+                            <span class="badge badge-secondary" style="position:static; margin-left:auto;">Easy</span>
+                        </div>
+                    </div>
+                    <button class="btn-add-planner"><i class="fas fa-plus"></i> Add to Planner</button>
+                </a>
+                
+            </div>
+
+            <!-- Pagination -->
+            <div class="pagination">
+                <button class="page-btn"><i class="fas fa-chevron-left"></i></button>
+                <button class="page-btn active">1</button>
+                <button class="page-btn">2</button>
+                <button class="page-btn">3</button>
+                <button class="page-btn" style="border:none; background:transparent;">...</button>
+                <button class="page-btn"><i class="fas fa-chevron-right"></i></button>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-grid">
+            <div class="footer-col">
+                <h4 class="logo">NutriPlan</h4>
+                <p>Making healthy eating simple and accessible for the modern lifestyle. Plan, cook, and thrive.</p>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                </div>
+            </div>
+
+            <div class="footer-col">
+                <h4>App</h4>
+                <ul class="footer-links">
+                    <li><a href="recipes.html">Recipes</a></li>
+                    <li><a href="meal-planner.html">Meal Planner</a></li>
+                    <li><a href="shopping-list.html">Shopping List</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h4>Support</h4>
+                <ul class="footer-links">
+                    <li><a href="#">Contact Us</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Terms of Service</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h4>Stay Healthy</h4>
+                <p>Get weekly recipes and health tips.</p>
+                <form class="newsletter-form">
+                    <input type="email" placeholder="Email address" required>
+                    <button type="submit">Join</button>
+                </form>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 NutriPlan. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>
