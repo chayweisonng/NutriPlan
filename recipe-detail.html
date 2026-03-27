@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -7,6 +8,7 @@
     <link rel="stylesheet" href="style.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 </head>
+
 <body>
     <!-- Header -->
     <header class="header">
@@ -37,7 +39,8 @@
         <div class="breadcrumb-bar">
             <div class="breadcrumbs">
                 <a href="index.html">Home</a> <span thin-chevron-right-font-size-0dot7rem></span>
-                <a href="recipes.html">Recipes</a> <span><i class="fas fa-chevron-right" style="font-size:0.7rem;"></i></span>
+                <a href="recipes.html">Recipes</a> <span><i class="fas fa-chevron-right"
+                        style="font-size:0.7rem;"></i></span>
                 <strong>Buddha Bowl</strong>
             </div>
             <div class="action-buttons">
@@ -47,50 +50,100 @@
             </div>
         </div>
 
-        <div class="recipe-header-title">
-            <span class="tag" style="background-color: #E8F5E9; color: var(--secondary-green); font-weight: bold;">Healthy Lunch</span>
-            <div style="margin-top: 1rem;">
-                <h1>Harvest Quinoa Buddha Bowl</h1>
-                <span class="badge badge-secondary badge-title" style="color: var(--primary-orange); border-color: var(--primary-orange);">RM 10</span>
+        <div class="recipe-hero-container">
+            <div class="rh-tag">
+                <span class="tag desktop-only"
+                    style="background-color: #E8F5E9; color: var(--secondary-green); font-weight: bold; padding: 0.4rem 1rem;">Healthy
+                    Lunch</span>
+                <span class="tag mobile-only"
+                    style="background-color: var(--primary-green); color: white; font-weight: bold; padding: 0.4rem 1rem;">Healthy
+                    Lunch
+                </span>
             </div>
-            <p>A nutrient-dense combination of fluffy quinoa, roasted sweet potatoes, and fresh greens, drizzled with a creamy tahini lemon dressing. Perfect for meal prep and high-energy days.</p>
-        </div>
 
-        <div class="recipe-hero-split">
-            <div class="recipe-hero-img">
-                <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=1000&h=600&fit=crop" alt="Harvest Quinoa Buddha Bowl">
+            <div class="rh-title">
+                <h1>Harvest Quinoa Buddha Bowl</h1>
+                <span class="badge badge-secondary badge-title"
+                    style="position:unset; color: var(--secondary-green); border-color: var(--secondary-green); background-color: transparent; font-size: medium;">RM
+                    10</span>
             </div>
-            
-            <div class="stats-card">
-                <div class="stats-grid">
-                    <div class="stat-item">
+
+            <div class="rh-desc">
+                <p>A nutrient-dense combination of fluffy quinoa, roasted sweet potatoes, and fresh greens, drizzled
+                    with a creamy tahini lemon dressing. Perfect for meal prep and high-energy days.</p>
+            </div>
+
+            <div class="rh-image">
+                <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=1000&h=600&fit=crop"
+                    alt="Harvest Quinoa Buddha Bowl">
+            </div>
+
+            <div class="rh-stats">
+                <div class="stats-card-desktop desktop-only">
+                    <div class="stat-item-desktop">
                         <i class="far fa-clock"></i>
                         <span>PREP TIME</span>
                         <strong>15 min</strong>
                     </div>
-                    <div class="stat-item">
+                    <div class="stat-item-desktop">
                         <i class="fas fa-chart-line"></i>
                         <span>DIFFICULTY</span>
                         <strong>Medium</strong>
                     </div>
-                    <div class="stat-item">
+                    <div class="stat-item-desktop">
                         <i class="fas fa-user-friends"></i>
                         <span>SERVINGS</span>
                         <strong>2 Persons</strong>
                     </div>
-                    <div class="stat-item">
+                    <div class="stat-item-desktop">
                         <i class="fas fa-fire-alt"></i>
                         <span>CALORIES</span>
                         <strong>480 kcal</strong>
                     </div>
                 </div>
-                
-                <div class="quick-notes">
-                    <h4>Quick Notes <i class="far fa-check-circle"></i></h4>
-                    <p>Best enjoyed fresh, but roasted components can be stored in the fridge for up to 4 days for quick assembly.</p>
+
+                <div class="stats-card-mobile mobile-only">
+                    <div class="stat-item-mobile">
+                        <i class="far fa-clock"></i>
+                        <span>PREP</span>
+                        <strong>15 min</strong>
+                    </div>
+                    <div class="stat-item-mobile">
+                        <i class="fas fa-chart-line"></i>
+                        <span>LEVEL</span>
+                        <strong>Med</strong>
+                    </div>
+                    <div class="stat-item-mobile">
+                        <i class="fas fa-user-friends"></i>
+                        <span>SERVES</span>
+                        <strong>2 Pers</strong>
+                    </div>
+                    <div class="stat-item-mobile">
+                        <i class="fas fa-fire-alt"></i>
+                        <span>CALS</span>
+                        <strong>480</strong>
+                    </div>
+                </div>
+            </div>
+
+            <div class="rh-notes">
+                <div class="notes-card-desktop desktop-only">
+                    <div class="desktop-notes-header">
+                        <h4>Quick Notes</h4>
+                        <i class="far fa-check-circle"></i>
+                    </div>
+                    <p>Best enjoyed fresh, but roasted components can be stored in the fridge for up to 4 days for quick
+                        assembly.</p>
+                </div>
+
+                <div class="notes-card-mobile mobile-only">
+                    <div class="mobile-note-icon"><i class="far fa-check-circle"></i></div>
+                    <p>Best enjoyed fresh, but roasted components can be stored in the fridge for up to 4 days for quick
+                        assembly.</p>
                 </div>
             </div>
         </div>
+
 
         <div class="recipe-content-split">
             <div class="sidebar-wrapper">
@@ -146,7 +199,8 @@
                             </label>
                         </li>
                     </ul>
-                    <a href="shopping-list.html" class="btn-text-green"><i class="fas fa-shopping-cart"></i> Add to Shopping List</a>
+                    <a href="shopping-list.html" class="btn-text-green"><i class="fas fa-shopping-cart"></i> Add to
+                        Shopping List</a>
                 </div>
 
                 <div class="nutrition-card">
@@ -181,15 +235,17 @@
 
             <div class="instructions">
                 <h3><i class="far fa-play-circle"></i> Cooking Instructions</h3>
-                
+
                 <div class="instruction-step">
                     <div class="step-number">1</div>
                     <div class="step-content">
                         <h4>Prepare the Base</h4>
-                        <p>Cook quinoa in boiling water or vegetable broth for 15 minutes until fluffy. Drain any excess liquid and fluff with a fork.</p>
+                        <p>Cook quinoa in boiling water or vegetable broth for 15 minutes until fluffy. Drain any excess
+                            liquid and fluff with a fork.</p>
                         <div class="step-tip">
                             <i class="fas fa-info-circle"></i>
-                            <div>Tip: Rinsing quinoa under cold water for 30 seconds removes the natural coating (saponin) that can make it taste bitter.</div>
+                            <div>Tip: Rinsing quinoa under cold water for 30 seconds removes the natural coating
+                                (saponin) that can make it taste bitter.</div>
                         </div>
                     </div>
                 </div>
@@ -198,7 +254,8 @@
                     <div class="step-number">2</div>
                     <div class="step-content">
                         <h4>Roast the Vegetables</h4>
-                        <p>Toss cubed sweet potatoes in olive oil and salt. Roast at 400°F (200°C) for 25 minutes until golden brown and tender.</p>
+                        <p>Toss cubed sweet potatoes in olive oil and salt. Roast at 400°F (200°C) for 25 minutes until
+                            golden brown and tender.</p>
                     </div>
                 </div>
 
@@ -206,7 +263,8 @@
                     <div class="step-number">3</div>
                     <div class="step-content">
                         <h4>Assemble the Bowl</h4>
-                        <p>Start with a bed of fresh baby spinach. Add the cooked quinoa in one section, followed by roasted sweet potatoes and chickpeas.</p>
+                        <p>Start with a bed of fresh baby spinach. Add the cooked quinoa in one section, followed by
+                            roasted sweet potatoes and chickpeas.</p>
                     </div>
                 </div>
 
@@ -214,7 +272,8 @@
                     <div class="step-number">4</div>
                     <div class="step-content">
                         <h4>Add Toppings & Garnish</h4>
-                        <p>Place sliced avocado on top. Drizzle generously with tahini dressing and sprinkle with black sesame seeds.</p>
+                        <p>Place sliced avocado on top. Drizzle generously with tahini dressing and sprinkle with black
+                            sesame seeds.</p>
                     </div>
                 </div>
 
@@ -234,15 +293,17 @@
                 <h2>Related Recipes</h2>
                 <a href="recipes.html" class="explore-link">View Library <i class="fas fa-arrow-right"></i></a>
             </div>
-            
+
             <div class="recipe-grid">
                 <!-- Card 1 -->
                 <div class="recipe-card">
                     <div class="recipe-img-container" style="height:180px;">
-                        <img src="https://images.unsplash.com/photo-1540189549336-e6e99c3679fe?w=500&h=400&fit=crop" alt="Chickpea Salad">
+                        <img src="https://images.unsplash.com/photo-1540189549336-e6e99c3679fe?w=500&h=400&fit=crop"
+                            alt="Chickpea Salad">
                     </div>
                     <div class="recipe-content">
-                        <div style="font-size:0.8rem; color:var(--text-muted); margin-bottom:0.5rem;"><i class="far fa-clock"></i> 15 MIN</div>
+                        <div style="font-size:0.8rem; color:var(--text-muted); margin-bottom:0.5rem;"><i
+                                class="far fa-clock"></i> 15 MIN</div>
                         <h4 style="margin:0;">Mediterranean Chickpea Salad</h4>
                     </div>
                 </div>
@@ -250,10 +311,12 @@
                 <!-- Card 2 -->
                 <div class="recipe-card">
                     <div class="recipe-img-container" style="height:180px;">
-                        <img src="https://images.unsplash.com/photo-1467003909585-2f8a72700288?w=500&h=400&fit=crop" alt="Asparagus">
+                        <img src="https://images.unsplash.com/photo-1467003909585-2f8a72700288?w=500&h=400&fit=crop"
+                            alt="Asparagus">
                     </div>
                     <div class="recipe-content">
-                        <div style="font-size:0.8rem; color:var(--text-muted); margin-bottom:0.5rem;"><i class="far fa-clock"></i> 20 MIN</div>
+                        <div style="font-size:0.8rem; color:var(--text-muted); margin-bottom:0.5rem;"><i
+                                class="far fa-clock"></i> 20 MIN</div>
                         <h4 style="margin:0;">Zesty Lemon Asparagus</h4>
                     </div>
                 </div>
@@ -261,10 +324,12 @@
                 <!-- Card 3 -->
                 <div class="recipe-card">
                     <div class="recipe-img-container" style="height:180px;">
-                        <img src="https://images.unsplash.com/photo-1512058564366-18510be2db19?w=500&h=400&fit=crop" alt="Tofu Bowl">
+                        <img src="https://images.unsplash.com/photo-1512058564366-18510be2db19?w=500&h=400&fit=crop"
+                            alt="Tofu Bowl">
                     </div>
                     <div class="recipe-content">
-                        <div style="font-size:0.8rem; color:var(--text-muted); margin-bottom:0.5rem;"><i class="far fa-clock"></i> 35 MIN</div>
+                        <div style="font-size:0.8rem; color:var(--text-muted); margin-bottom:0.5rem;"><i
+                                class="far fa-clock"></i> 35 MIN</div>
                         <h4 style="margin:0;">Spicy Tofu Grain Bowl</h4>
                     </div>
                 </div>
@@ -321,4 +386,5 @@
 
     <script src="app.js"></script>
 </body>
+
 </html>
